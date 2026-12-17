@@ -1,399 +1,129 @@
 {
-  "load": {
-    "title": "阿宝简历及案例集 2026 · 01/48",
-    "inner": [
-      1920,
-      1080
-    ],
-    "stage": [
-      0,
-      0,
-      1920,
-      1080
-    ],
-    "slides": 48,
-    "overviewCards": 48,
-    "index": 0,
-    "imgNatural": [
-      2560,
-      1440
-    ],
-    "errors": []
+  "verifiedAt": "2026-12-18 (Asia/Shanghai)",
+  "browser": "Chrome 159 Headless, 1365x768",
+  "site": "https://amberlinabao-bit.github.io/abao-2026-h5/",
+  "publicFreshCache": {
+    "coverMs": 1108,
+    "video1ClickToFirstFrameMs": 5,
+    "video1ReadyState": 4,
+    "video1Paused": false
   },
-  "arrowRight": 1,
-  "arrowLeft": 0,
-  "stageClickNext": 1,
-  "uiNext": 2,
-  "end": 47,
-  "endNextDisabled": true,
+  "publicSequentialBrowsing": [
+    {
+      "page": "v1",
+      "clickToFirstFrameMs": 90,
+      "readyState": 4
+    },
+    {
+      "page": "v2",
+      "clickToFirstFrameMs": 650,
+      "readyState": 4
+    },
+    {
+      "page": "v3",
+      "clickToFirstFrameMs": 595,
+      "readyState": 4
+    },
+    {
+      "page": "v5",
+      "clickToFirstFrameMs": 200,
+      "readyState": 4
+    },
+    {
+      "page": "v6",
+      "clickToFirstFrameMs": 584,
+      "readyState": 4
+    },
+    {
+      "page": "v7",
+      "clickToFirstFrameMs": 519,
+      "readyState": 4
+    },
+    {
+      "page": "v8",
+      "clickToFirstFrameMs": 2128,
+      "readyState": 4
+    }
+  ],
+  "localAllEight": [
+    {
+      "video": "v1",
+      "page": 32,
+      "clickToFirstFrameMs": 129,
+      "readyState": 4,
+      "durationSeconds": 39.44,
+      "error": null
+    },
+    {
+      "video": "v2",
+      "page": 35,
+      "clickToFirstFrameMs": 94,
+      "readyState": 4,
+      "durationSeconds": 69.4,
+      "error": null
+    },
+    {
+      "video": "v4",
+      "page": 42,
+      "clickToFirstFrameMs": 63,
+      "readyState": 4,
+      "durationSeconds": 11,
+      "error": null
+    },
+    {
+      "video": "v3",
+      "page": 42,
+      "clickToFirstFrameMs": 104,
+      "readyState": 4,
+      "durationSeconds": 200.04,
+      "error": null
+    },
+    {
+      "video": "v5",
+      "page": 43,
+      "clickToFirstFrameMs": 93,
+      "readyState": 4,
+      "durationSeconds": 45,
+      "error": null
+    },
+    {
+      "video": "v6",
+      "page": 44,
+      "clickToFirstFrameMs": 61,
+      "readyState": 4,
+      "durationSeconds": 45,
+      "error": null
+    },
+    {
+      "video": "v7",
+      "page": 45,
+      "clickToFirstFrameMs": 88,
+      "readyState": 4,
+      "durationSeconds": 94.56,
+      "error": null
+    },
+    {
+      "video": "v8",
+      "page": 46,
+      "clickToFirstFrameMs": 67,
+      "readyState": 4,
+      "durationSeconds": 180.84,
+      "error": null
+    }
+  ],
   "overview": {
     "open": true,
     "cards": 48,
-    "current": 1,
-    "currentIndex": 0
+    "loaded": 48
   },
-  "overviewJump": 23,
-  "allSlideChecks": [
-    {
-      "page": 1,
-      "img": [
-        2560,
-        1440,
-        0
-      ]
-    },
-    {
-      "page": 3,
-      "img": [
-        2560,
-        1440,
-        0
-      ]
-    },
-    {
-      "page": 8,
-      "img": [
-        2560,
-        1440,
-        0
-      ]
-    },
-    {
-      "page": 20,
-      "img": [
-        2560,
-        1440,
-        0
-      ]
-    },
-    {
-      "page": 22,
-      "img": [
-        2560,
-        1440,
-        0
-      ]
-    },
-    {
-      "page": 32,
-      "img": [
-        2560,
-        1440,
-        1
-      ]
-    },
-    {
-      "page": 35,
-      "img": [
-        2560,
-        1440,
-        1
-      ]
-    },
-    {
-      "page": 42,
-      "img": [
-        2560,
-        1440,
-        2
-      ]
-    },
-    {
-      "page": 43,
-      "img": [
-        2560,
-        1440,
-        1
-      ]
-    },
-    {
-      "page": 44,
-      "img": [
-        2560,
-        1440,
-        1
-      ]
-    },
-    {
-      "page": 45,
-      "img": [
-        2560,
-        1440,
-        1
-      ]
-    },
-    {
-      "page": 46,
-      "img": [
-        2560,
-        1440,
-        1
-      ]
-    },
-    {
-      "page": 48,
-      "img": [
-        2560,
-        1440,
-        0
-      ]
-    }
-  ],
-  "videos": [
-    {
-      "id": "v1",
-      "page": 32,
-      "active": [
-        "v1"
-      ],
-      "playing": true,
-      "state": {
-        "readyState": 4,
-        "networkState": 1,
-        "paused": false,
-        "ended": false,
-        "duration": 39.44,
-        "currentTime": 1.021115,
-        "error": null,
-        "naturalWidth": 1920,
-        "naturalHeight": 1080
-      },
-      "dom": {
-        "paused": false,
-        "controls": true,
-        "time": 1.022321,
-        "dur": 39.44,
-        "ready": 4,
-        "network": 1,
-        "err": null,
-        "videoW": 1920,
-        "videoH": 1080,
-        "overlayOpacity": null
-      }
-    },
-    {
-      "id": "v2",
-      "page": 35,
-      "active": [
-        "v2"
-      ],
-      "playing": true,
-      "state": {
-        "readyState": 4,
-        "networkState": 1,
-        "paused": false,
-        "ended": false,
-        "duration": 69.403991,
-        "currentTime": 1.036403,
-        "error": null,
-        "naturalWidth": 1080,
-        "naturalHeight": 1920
-      },
-      "dom": {
-        "paused": false,
-        "controls": true,
-        "time": 1.037942,
-        "dur": 69.403991,
-        "ready": 4,
-        "network": 1,
-        "err": null,
-        "videoW": 1080,
-        "videoH": 1920,
-        "overlayOpacity": null
-      }
-    },
-    {
-      "id": "v4",
-      "page": 42,
-      "active": [
-        "v4"
-      ],
-      "playing": true,
-      "state": {
-        "readyState": 4,
-        "networkState": 1,
-        "paused": false,
-        "ended": false,
-        "duration": 11,
-        "currentTime": 1.035515,
-        "error": null,
-        "naturalWidth": 750,
-        "naturalHeight": 1334
-      },
-      "dom": {
-        "paused": false,
-        "controls": true,
-        "time": 1.037403,
-        "dur": 11,
-        "ready": 4,
-        "network": 1,
-        "err": null,
-        "videoW": 750,
-        "videoH": 1334,
-        "overlayOpacity": null
-      }
-    },
-    {
-      "id": "v3",
-      "page": 42,
-      "active": [
-        "v3"
-      ],
-      "playing": true,
-      "state": {
-        "readyState": 4,
-        "networkState": 1,
-        "paused": false,
-        "ended": false,
-        "duration": 200.04,
-        "currentTime": 1.055516,
-        "error": null,
-        "naturalWidth": 1298,
-        "naturalHeight": 2304
-      },
-      "dom": {
-        "paused": false,
-        "controls": true,
-        "time": 1.057111,
-        "dur": 200.04,
-        "ready": 4,
-        "network": 1,
-        "err": null,
-        "videoW": 1298,
-        "videoH": 2304,
-        "overlayOpacity": null
-      }
-    },
-    {
-      "id": "v5",
-      "page": 43,
-      "active": [
-        "v5"
-      ],
-      "playing": true,
-      "state": {
-        "readyState": 4,
-        "networkState": 1,
-        "paused": false,
-        "ended": false,
-        "duration": 45,
-        "currentTime": 1.017851,
-        "error": null,
-        "naturalWidth": 1920,
-        "naturalHeight": 1080
-      },
-      "dom": {
-        "paused": false,
-        "controls": true,
-        "time": 1.019652,
-        "dur": 45,
-        "ready": 4,
-        "network": 1,
-        "err": null,
-        "videoW": 1920,
-        "videoH": 1080,
-        "overlayOpacity": "1"
-      }
-    },
-    {
-      "id": "v6",
-      "page": 44,
-      "active": [
-        "v6"
-      ],
-      "playing": true,
-      "state": {
-        "readyState": 4,
-        "networkState": 1,
-        "paused": false,
-        "ended": false,
-        "duration": 45,
-        "currentTime": 1.035151,
-        "error": null,
-        "naturalWidth": 1920,
-        "naturalHeight": 1080
-      },
-      "dom": {
-        "paused": false,
-        "controls": true,
-        "time": 1.037163,
-        "dur": 45,
-        "ready": 4,
-        "network": 1,
-        "err": null,
-        "videoW": 1920,
-        "videoH": 1080,
-        "overlayOpacity": "1"
-      }
-    },
-    {
-      "id": "v7",
-      "page": 45,
-      "active": [
-        "v7"
-      ],
-      "playing": true,
-      "state": {
-        "readyState": 4,
-        "networkState": 1,
-        "paused": false,
-        "ended": false,
-        "duration": 94.6,
-        "currentTime": 1.019465,
-        "error": null,
-        "naturalWidth": 1920,
-        "naturalHeight": 1080
-      },
-      "dom": {
-        "paused": false,
-        "controls": true,
-        "time": 1.021622,
-        "dur": 94.6,
-        "ready": 4,
-        "network": 1,
-        "err": null,
-        "videoW": 1920,
-        "videoH": 1080,
-        "overlayOpacity": null
-      }
-    },
-    {
-      "id": "v8",
-      "page": 46,
-      "active": [
-        "v8"
-      ],
-      "playing": true,
-      "state": {
-        "readyState": 4,
-        "networkState": 1,
-        "paused": false,
-        "ended": false,
-        "duration": 180.84,
-        "currentTime": 1.041535,
-        "error": null,
-        "naturalWidth": 1920,
-        "naturalHeight": 1080
-      },
-      "dom": {
-        "paused": false,
-        "controls": true,
-        "time": 1.043114,
-        "dur": 180.84,
-        "ready": 4,
-        "network": 1,
-        "err": null,
-        "videoW": 1920,
-        "videoH": 1080,
-        "overlayOpacity": null
-      }
-    }
-  ],
-  "afterIdle": {
-    "idle": true,
-    "chromeOpacity": "0",
-    "hintOpacity": "0"
+  "videoSizesMB": {
+    "before": 552.6,
+    "after": 153.6
   },
-  "console": [],
-  "exceptions": []
+  "pageImageSizesMB": {
+    "beforePng": 112.6,
+    "afterWebpQ95": 24.4
+  },
+  "h5TotalMB": 185.2,
+  "note": "Public sequential timings: v1 90ms, v2 650ms, v3 595ms, v5 200ms, v6 584ms, v7 519ms; v8 was 2128ms after rapid clicking without waiting. Local all-eight after 300ms dwell: 63-129ms."
 }
