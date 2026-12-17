@@ -276,18 +276,20 @@
     shell.classList.remove('is-active', 'is-loading');
   }
 
-  function resetVideosOnSlide(i, resetAll) {
+  function resetVideosOnSlide(i) {
     var sec = slideEls[i];
     if (!sec) return;
-    Array.prototype.forEach.call(sec.querySelectorAll('.video-shell.is-active'), function (shell) {
+    Array.prototype.forEach.call(sec.querySelectorAll('.video-shell'), function (shell) {
       resetShell(shell);
+      var video = shell.querySelector('video');
+      if (video) {
+        // Abort buffering for pages we have left, so it cannot compete with
+        // the video the visitor is about to play next.
+        video.preload = 'none';
+        try { video.load(); } catch (e) {}
+        delete video.dataset.primed;
+      }
     });
-    if (resetAll) {
-      Array.prototype.forEach.call(sec.querySelectorAll('.video-shell:not(.is-active)'), function (shell) {
-        var video = shell.querySelector('video');
-        if (video) { try { video.currentTime = 0; } catch (e) {} }
-      });
-    }
     sec.classList.remove('video-active');
   }
 
@@ -358,7 +360,7 @@
     if (next === index && !opts.force) return;
     var old = index;
     if (old >= 0) {
-      resetVideosOnSlide(old, true);
+      resetVideosOnSlide(old);
       slideEls[old].classList.remove('active');
       slideEls[old].setAttribute('aria-hidden', 'true');
     }
