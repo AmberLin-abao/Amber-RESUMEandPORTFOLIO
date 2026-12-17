@@ -24,6 +24,7 @@
   var total = DECK.pageCount;
   var index = -1;
   var slideEls = [];
+  var videoSlides = {};
   var videoShells = {};
   var overviewCards = [];
   var overviewBuilt = false;
@@ -71,6 +72,7 @@
   /* ---------- video overlays at the exact original PowerPoint geometry ---------- */
   var overlayAdded = {};
   DECK.videos.forEach(function (v) {
+    videoSlides[v.slide - 1] = true;
     var sec = slideEls[v.slide - 1];
     var shell = doc.createElement('div');
     shell.className = 'video-shell';
@@ -374,10 +376,12 @@
     sec.setAttribute('aria-hidden', 'false');
     loadStill(index);
     primeVideosOnSlide(index);
-    // Warm the videos on the next page too. During a normal next-page read
-    // (for example, the section page before slide 32) this gives them time to
-    // buffer well before the visitor presses play.
-    primeVideosOnSlide(index + 1);
+    // Warm the next video slide (looking up to two pages ahead, through a
+    // section/title page). It gives the next clip time to buffer before the
+    // visitor even arrives, so pressing play feels immediate.
+    for (var look = index + 1; look <= index + 2 && look < total; look++) {
+      if (videoSlides[look]) { primeVideosOnSlide(look); break; }
+    }
     prefetchAround(index);
     updateChrome();
     writeHash(index);
