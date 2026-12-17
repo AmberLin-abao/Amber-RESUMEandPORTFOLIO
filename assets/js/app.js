@@ -32,6 +32,7 @@
   var hintTimer = 0;
   var toastTimer = 0;
   var swipe = null;
+  var activeTouchPointers = 0;
   var suppressClickUntil = 0;
   var lastTouchAt = 0;
   var lastNavAt = 0;
@@ -441,10 +442,9 @@
   function fitStage() {
     var vw = window.innerWidth;
     var vh = window.innerHeight;
-    if (window.visualViewport) {
-      vw = Math.max(1, Math.round(window.visualViewport.width));
-      vh = Math.max(1, Math.round(window.visualViewport.height));
-    }
+    // Use the layout viewport (not visualViewport) here. When the visitor
+    // pinch-zooms to read dense slides, the visual viewport shrinks; keeping
+    // the layout width stable is what lets the zoomed image stay enlarged.
     var w = Math.min(vw, vh * 16 / 9);
     var h = w * 9 / 16;
     stage.style.width = w + 'px';
@@ -452,7 +452,6 @@
   }
   window.addEventListener('resize', fitStage);
   window.addEventListener('orientationchange', function () { window.setTimeout(fitStage, 120); });
-  if (window.visualViewport) window.visualViewport.addEventListener('resize', fitStage);
 
   /* ---------- auto-hiding chrome ---------- */
   function wakeUI(ms) {
@@ -486,11 +485,18 @@
   }, false);
 
   stage.addEventListener('pointerdown', function (e) {
-    if (e.pointerType === 'touch' && !(e.target.closest && e.target.closest('.video-shell.is-active'))) {
-      swipe = { id: e.pointerId, x: e.clientX, y: e.clientY, t: Date.now() };
+    if (e.pointerType === 'touch') {
+      activeTouchPointers += 1;
+      // A second finger starts a native pinch-zoom; never treat it as a swipe.
+      if (activeTouchPointers === 1 && !(e.target.closest && e.target.closest('.video-shell.is-active'))) {
+        swipe = { id: e.pointerId, x: e.clientX, y: e.clientY, t: Date.now() };
+      } else {
+        swipe = null;
+      }
     }
   }, { passive: true });
   stage.addEventListener('pointerup', function (e) {
+    if (e.pointerType === 'touch') activeTouchPointers = Math.max(0, activeTouchPointers - 1);
     if (!swipe || e.pointerId !== swipe.id) return;
     var dx = e.clientX - swipe.x;
     var dy = e.clientY - swipe.y;
@@ -503,7 +509,10 @@
       if (dx < 0) goNext(); else goPrev();
     }
   }, { passive: true });
-  stage.addEventListener('pointercancel', function () { swipe = null; }, { passive: true });
+  stage.addEventListener('pointercancel', function (e) {
+    if (e.pointerType === 'touch') activeTouchPointers = Math.max(0, activeTouchPointers - 1);
+    swipe = null;
+  }, { passive: true });
 
   doc.addEventListener('keydown', function (e) {
     wakeUI(4500);
