@@ -372,6 +372,10 @@
     sec.setAttribute('aria-hidden', 'false');
     loadStill(index);
     primeVideosOnSlide(index);
+    // Warm the videos on the next page too. During a normal next-page read
+    // (for example, the section page before slide 32) this gives them time to
+    // buffer well before the visitor presses play.
+    primeVideosOnSlide(index + 1);
     prefetchAround(index);
     updateChrome();
     writeHash(index);
