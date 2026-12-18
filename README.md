@@ -4,7 +4,7 @@
 
 ## 在线观看
 
-已发布到 GitHub Pages：**https://amberlinabao-bit.github.io/abao-2026-h5/**
+已发布到 GitHub Pages：**https://amberlin-abao.github.io/Amber-RESUMEandCASE/**
 
 把上面的网址发给别人，电脑或手机浏览器打开即可观看；也可以直接发送 `docs/qr-code.png` 二维码给朋友扫码或长按识别。二维码指向的链接已用系统扫码识别验证。离线备份使用本文件夹内的 `index.html`。
 
